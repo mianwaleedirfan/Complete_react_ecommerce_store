@@ -1,0 +1,5 @@
+# Complete_react_ecommerce_store Changelog & Development History
+
+All notable changes and engineering updates are documented here.
+
+- `2025-07-09`: Add product reviews and star rating component
