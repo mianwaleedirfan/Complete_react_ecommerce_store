@@ -14,3 +14,4 @@ All notable changes and engineering updates are documented here.
 - `2025-08-08`: Add product category filtering and price range slider
 - `2025-08-08`: Add responsive navigation bar with mobile hamburger menu
 - `2025-08-12`: Implement Redux Toolkit store for cart state management
+- `2025-08-18`: Implement toast notifications for cart item actions
