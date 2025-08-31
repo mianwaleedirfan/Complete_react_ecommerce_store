@@ -16,3 +16,4 @@ All notable changes and engineering updates are documented here.
 - `2025-08-12`: Implement Redux Toolkit store for cart state management
 - `2025-08-18`: Implement toast notifications for cart item actions
 - `2025-08-29`: Integrate Stripe checkout API and payment confirmation
+- `2025-08-31`: Add product category filtering and price range slider
