@@ -20,3 +20,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-04`: Implement Redux Toolkit store for cart state management
 - `2025-09-04`: Implement Redux Toolkit store for cart state management
 - `2025-09-05`: Implement localStorage persistence for shopping cart items
+- `2025-09-05`: Implement toast notifications for cart item actions
