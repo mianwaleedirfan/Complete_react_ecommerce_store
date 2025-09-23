@@ -32,3 +32,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-17`: Integrate Stripe checkout API and payment confirmation
 - `2025-09-19`: Add product category filtering and price range slider
 - `2025-09-19`: Add product category filtering and price range slider
+- `2025-09-23`: Implement Redux Toolkit store for cart state management
