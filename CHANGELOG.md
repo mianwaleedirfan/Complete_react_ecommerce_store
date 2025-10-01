@@ -38,3 +38,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-26`: Add product reviews and star rating component
 - `2025-09-26`: Add responsive navigation bar with mobile hamburger menu
 - `2025-09-27`: Implement toast notifications for cart item actions
+- `2025-10-01`: Add product reviews and star rating component
