@@ -43,3 +43,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-09`: Add product reviews and star rating component
 - `2025-10-09`: Integrate Stripe checkout API and payment confirmation
 - `2025-10-10`: Integrate Stripe checkout API and payment confirmation
+- `2025-10-13`: Add product category filtering and price range slider
