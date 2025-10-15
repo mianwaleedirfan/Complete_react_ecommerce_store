@@ -45,3 +45,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-10`: Integrate Stripe checkout API and payment confirmation
 - `2025-10-13`: Add product category filtering and price range slider
 - `2025-10-15`: Add product category filtering and price range slider
+- `2025-10-15`: Add responsive navigation bar with mobile hamburger menu
