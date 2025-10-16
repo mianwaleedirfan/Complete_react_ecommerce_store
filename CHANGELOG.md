@@ -46,3 +46,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-13`: Add product category filtering and price range slider
 - `2025-10-15`: Add product category filtering and price range slider
 - `2025-10-15`: Add responsive navigation bar with mobile hamburger menu
+- `2025-10-16`: Add product category filtering and price range slider
