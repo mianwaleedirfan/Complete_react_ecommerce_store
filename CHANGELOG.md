@@ -64,3 +64,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-06`: Implement toast notifications for cart item actions
 - `2025-11-09`: Implement localStorage persistence for shopping cart items
 - `2025-11-09`: Implement Redux Toolkit store for cart state management
+- `2025-11-13`: Add product reviews and star rating component
