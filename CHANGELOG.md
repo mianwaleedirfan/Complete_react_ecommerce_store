@@ -67,3 +67,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-13`: Add product reviews and star rating component
 - `2025-11-13`: Implement Redux Toolkit store for cart state management
 - `2025-11-16`: Integrate Stripe checkout API and payment confirmation
+- `2025-11-17`: Implement toast notifications for cart item actions
