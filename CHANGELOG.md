@@ -82,3 +82,4 @@ All notable changes and engineering updates are documented here.
 - `2025-12-03`: Implement toast notifications for cart item actions
 - `2025-12-03`: Add product reviews and star rating component
 - `2025-12-05`: Integrate Stripe checkout API and payment confirmation
+- `2025-12-05`: Add product category filtering and price range slider
